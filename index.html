@@ -159,6 +159,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #9b2140;outline-offset:4p
 /* v1.2: Directly supplied handwritten heading becomes visible only after the image loads.
    If the asset is not present, keep the accessible text heading unchanged. */
 .hero .heroTitle .heroCalligraphy{width:min(100%,590px);height:auto;max-height:260px;object-fit:contain;object-position:left center;margin:18px 0 8px}
+/* Blend the original white-paper image into the site background; preserve the brushwork. */
+.heroCopy{background:var(--sand)}
+.hero .heroTitle .heroCalligraphy{mix-blend-mode:multiply}
 .hero .heroTitle.calligraphy-ready .heroCalligraphy{display:block}
 .hero .heroTitle.calligraphy-ready .titleLine{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden;white-space:nowrap}
 @media(max-width:680px){.hero .heroTitle .heroCalligraphy{max-height:200px;margin:10px 0}}
@@ -257,7 +260,7 @@ n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.r
     visual.hidden = false;
     heading.classList.add('calligraphy-ready');
   };
-  test.src = 'assets/IMG_20261220_100246.jpg';
+  test.src = 'assets/calligraphy-miyata-20261231.jpg';
 })();
 </script>
 </body></html>
